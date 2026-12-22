@@ -1,0 +1,14 @@
+{
+  "dependencies": [
+    "cpr",
+    {
+      "name": "curl",
+      "features": [
+        "http2"
+      ]
+    },
+    "fmt",
+    "nlohmann-json",
+    "wtl"
+  ]
+}

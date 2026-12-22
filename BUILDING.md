@@ -1,10 +1,7 @@
 - Make sure you have Visual Studio 2026 installed with the C++ workload, ATL and the Windows 11 SDK.
 
-- Install dependencies via vcpkg
-```
-vcpkg install cpr curl[http2] fmt nlohmann-json wtl --triplet x64-windows-static
-vcpkg install cpr curl[http2] fmt nlohmann-json wtl --triplet x86-windows-static
-```
+- `vcpkg` is required to install dependencies. You may choose to install it via `Visual Studio` or the
+project will pick up your locally cloned instance as it uses manifest mode.
 
 - Perform a recursive clone of the repository
 ```
